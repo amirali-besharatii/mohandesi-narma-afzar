@@ -13,7 +13,7 @@
 | ۳ | مدل‌سازی و UML | [Use Case و Activity Diagram](docs/session-03-uml-modeling.md) |
 | ۴ | اصول طراحی نرم‌افزار | [ماژول‌بندی، Cohesion و Coupling](docs/session-04-design-principles.md) |
 | ۵ | معماری نرم‌افزار | [معماری لایه‌ای و اینترفیس‌ها](docs/session-05-architecture.md) |
-| ۶ | آزمون میان‌ترم | **طبق درخواست دانشجو انجام نشده است.** |
+| ۶ | آزمون میان‌ترم | **میان ترم.** |
 | ۷ | تضمین کیفیت نرم‌افزار | [ابعاد کیفیت و Review Checklist](docs/session-07-sqa-review.md) |
 
 ## فرض‌های دامنه
